@@ -15,11 +15,9 @@ Build a FizzBuzz program that runs in Node.js:
 Build a simple calculator in an HTML page that performs basic operations (add, subtract, multiply, divide) using only concepts from Module 1: variables, numbers, and script in HTML.
 
 **Requirements**
-- **Option 1:** Uses only variables, loops, and conditionals from Modules 1–2. Output is correct for 1–100. Runs with `node fizzbuzz.js`.
-- **Option 2:** One HTML file with embedded or linked script. At least two number inputs and buttons (or one operator choice) for add, subtract, multiply, divide. Display the result. No concepts beyond Module 1 (variables, numbers, basic DOM if you already know it, or simple `prompt`/alert for input/output).
+Uses only variables, loops, and conditionals from Modules 1–2. Output is correct for 1–100. Runs with `node fizzbuzz.js`.
 
-**Submission**
-Submit your `.js` file (Option 1) or HTML (and optional `.js`) file (Option 2). Code should run without errors.
+One HTML file with embedded or linked script. At least two number inputs and buttons (or one operator choice) for add, subtract, multiply, divide. Display the result. No concepts beyond Module 1 (variables, numbers, basic DOM if you already know it, or simple `prompt`/alert for input/output).
 
 **Grading Criteria**
 
