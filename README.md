@@ -1,29 +1,128 @@
-# module-1-assignment
+# Module 1 Assignment
 
-build and submit these projects
+Build and submit the following project.
 
+---
 
-**FizzBuzz (Terminal)**
-Build a FizzBuzz program that runs in Node.js:
-- Print numbers 1 to 100
-- For multiples of 3, print "Fizz"
-- For multiples of 5, print "Buzz"
-- For multiples of both 3 and 5, print "FizzBuzz"
-- Run it with `node fizzbuzz.js`
+## Simple Calculator (Terminal)
 
-**Simple Calculator (Browser)**
-Build a simple calculator in an HTML page that performs basic operations (add, subtract, multiply, divide) using only concepts from Module 1: variables, numbers, and script in HTML.
+Build a simple calculator that runs in Node.js using `readline`.
 
-**Requirements**
-Uses only variables, loops, and conditionals from Modules 1–2. Output is correct for 1–100. Runs with `node fizzbuzz.js`.
+Your program should:
 
-One HTML file with embedded or linked script. At least two number inputs and buttons (or one operator choice) for add, subtract, multiply, divide. Display the result. No concepts beyond Module 1 (variables, numbers, basic DOM if you already know it, or simple `prompt`/alert for input/output).
+- ask the user for two numbers
+- calculate a result
+- display the result in the terminal
 
-**Grading Criteria**
+This assignment practices:
+
+- variables
+- numbers
+- strings
+- terminal input with `readline`
+- JavaScript execution with Node.js
+
+---
+
+## Project Requirements
+
+Your calculator must:
+
+- Use `readline` for user input
+- Ask the user for:
+  - first number
+  - second number
+- Perform at least ONE operation:
+  - addition
+  - subtraction
+  - multiplication
+  - division
+- Display the result using `console.log()`
+
+---
+
+## Example
+
+```txt
+Enter first number: 5
+Enter second number: 10
+
+Result: 15
+```
+
+---
+
+## Example Starter Structure
+
+```javascript
+const readline = require('readline');
+
+const rl = readline.createInterface({
+    input: process.stdin,
+    output: process.stdout
+});
+```
+
+You should continue the program from there.
+
+---
+
+## Allowed Concepts
+
+Only use concepts from Module 1:
+
+- variables
+- strings
+- numbers
+- `Number()`
+- `console.log()`
+- `readline`
+- basic arithmetic
+
+You are NOT required to use:
+
+- loops
+- conditionals
+- functions
+- arrays
+- DOM manipulation
+- browser tools
+
+---
+
+## File Requirements
+
+Submit:
+
+```txt
+repo link
+```
+
+Your project should run with:
+
+```bash
+node calculator.js
+```
+
+---
+
+## Grading Criteria
 
 | Criterion | Weight |
-|-----------|--------|
-| Correct output / behavior (FizzBuzz rules or correct math) | 40% |
-| Use of variables, types, and control flow as taught | 30% |
-| Code runs (Node or browser) and is readable | 20% |
-| Follows instructions (file name, structure) | 10% |
+|---|---|
+| Correct math result | 40% |
+| Proper use of `readline` and variables | 30% |
+| Program runs correctly | 20% |
+| Code readability | 10% |
+
+---
+
+## Submission
+
+Submit your `calculator.js` file.
+
+Your calculator should:
+
+- run without errors
+- correctly calculate the result
+- follow the assignment requirements above
